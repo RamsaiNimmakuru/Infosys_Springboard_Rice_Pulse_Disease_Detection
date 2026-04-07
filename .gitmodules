@@ -1,0 +1,3 @@
+[submodule "Issue_rice_leaf"]
+	path = Issue_rice_leaf
+	url = https://github.com/RamsaiNimmakuru/Infosys_Springboard_Rice_Pulse_Disease_Detection.git
